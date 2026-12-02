@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Правильное питание</string>
+
+    <!-- Экран входа -->
+    <string name="login_title">Правильное питание</string>
+    <string name="login_subtitle">Вход в приложение</string>
+    <string name="hint_name">Имя</string>
+    <string name="hint_password">Пароль</string>
+    <string name="btn_login">Войти</string>
+    <string name="error_empty_fields">Заполните все поля</string>
+
+    <!-- Экран меню -->
+    <string name="menu_hello">Привет, %1$s!</string>
+    <string name="menu_subtitle">Что будем делать?</string>
+    <string name="menu_add">Добавить блюдо</string>
+    <string name="menu_list">Мои блюда</string>
+    <string name="menu_exit">Выход</string>
+
+    <!-- Экран формы -->
+    <string name="form_title">Новое блюдо</string>
+    <string name="hint_dish_name">Название блюда</string>
+    <string name="hint_calories">Калории (ккал)</string>
+    <string name="btn_find_calories">Узнать калории</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="error_empty_name">Введите название блюда</string>
+    <string name="api_loading">Запрос к Spoonacular...</string>
+    <string name="api_need_key">Вставьте API-ключ в SpoonacularApi.kt</string>
+    <string name="api_error">Не удалось получить данные. Проверьте ключ и интернет.</string>
+    <string name="nutrients_format">Белки: %1$d г · Жиры: %2$d г · Углеводы: %3$d г</string>
+
+    <!-- Экран списка -->
+    <string name="list_title">Мои блюда</string>
+    <string name="list_empty">Пока нет блюд</string>
+    <string name="btn_add">Добавить блюдо</string>
+    <string name="btn_delete">Удалить</string>
+    <string name="calories_format">Калории: %1$s ккал</string>
+    <string name="calories_unknown">Калории не указаны</string>
+
+    <!-- Общее -->
+    <string name="user_name">Пользователь</string>
+</resources>
