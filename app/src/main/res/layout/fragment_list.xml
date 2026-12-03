@@ -7,11 +7,13 @@
     android:padding="16dp">
 
     <TextView
-        style="@style/Title"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
-        android:text="@string/list_title" />
+        android:text="@string/list_title"
+        android:textColor="@color/text"
+        android:textSize="16sp"
+        android:textStyle="bold" />
 
     <TextView
         android:id="@+id/emptyText"
@@ -35,7 +37,13 @@
 
     <Button
         android:id="@+id/addButton"
-        style="@style/PrimaryButton"
-        android:text="@string/btn_add" />
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/accent"
+        android:text="@string/btn_add"
+        android:textAllCaps="false"
+        android:textColor="@android:color/black"
+        android:textSize="14sp" />
 
 </LinearLayout>

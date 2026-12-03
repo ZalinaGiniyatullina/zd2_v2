@@ -14,27 +14,47 @@
         android:padding="28dp">
 
         <TextView
-            style="@style/Title"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/login_title" />
+            android:text="@string/login_title"
+            android:textColor="@color/text"
+            android:textSize="16sp"
+            android:textStyle="bold" />
 
         <TextView
-            style="@style/Subtitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/login_subtitle" />
+            android:layout_marginTop="2dp"
+            android:text="@string/login_subtitle"
+            android:textColor="@color/hint"
+            android:textSize="12sp" />
 
         <EditText
             android:id="@+id/nameInput"
-            style="@style/Field"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/accent"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/hint"
+            android:textSize="14sp"
             android:hint="@string/hint_name"
             android:inputType="textPersonName"
             android:maxLines="1" />
 
         <EditText
             android:id="@+id/passwordInput"
-            style="@style/Field"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/accent"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/hint"
+            android:textSize="14sp"
             android:hint="@string/hint_password"
             android:inputType="textPassword"
             android:maxLines="1"
@@ -51,8 +71,14 @@
 
         <Button
             android:id="@+id/loginButton"
-            style="@style/PrimaryButton"
-            android:text="@string/btn_login" />
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/accent"
+            android:text="@string/btn_login"
+            android:textAllCaps="false"
+            android:textColor="@android:color/black"
+            android:textSize="14sp" />
 
     </LinearLayout>
 </ScrollView>

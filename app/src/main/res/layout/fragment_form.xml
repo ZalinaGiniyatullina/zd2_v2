@@ -13,21 +13,39 @@
         android:padding="20dp">
 
         <TextView
-            style="@style/Title"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/form_title" />
+            android:text="@string/form_title"
+            android:textColor="@color/text"
+            android:textSize="16sp"
+            android:textStyle="bold" />
 
         <EditText
             android:id="@+id/nameInput"
-            style="@style/Field"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/accent"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/hint"
+            android:textSize="14sp"
             android:hint="@string/hint_dish_name"
             android:inputType="text"
             android:maxLines="1" />
 
         <EditText
             android:id="@+id/caloriesInput"
-            style="@style/Field"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/accent"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/hint"
+            android:textSize="14sp"
             android:hint="@string/hint_calories"
             android:inputType="number"
             android:maxLines="1" />
@@ -61,13 +79,25 @@
 
         <Button
             android:id="@+id/findButton"
-            style="@style/SecondaryButton"
-            android:text="@string/btn_find_calories" />
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/card"
+            android:text="@string/btn_find_calories"
+            android:textAllCaps="false"
+            android:textColor="@color/accent"
+            android:textSize="13sp" />
 
         <Button
             android:id="@+id/saveButton"
-            style="@style/PrimaryButton"
-            android:text="@string/btn_save" />
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/accent"
+            android:text="@string/btn_save"
+            android:textAllCaps="false"
+            android:textColor="@android:color/black"
+            android:textSize="14sp" />
 
     </LinearLayout>
 </ScrollView>

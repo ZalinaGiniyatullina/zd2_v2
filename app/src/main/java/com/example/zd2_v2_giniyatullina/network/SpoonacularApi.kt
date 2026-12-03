@@ -24,10 +24,6 @@ object SpoonacularApi {
         onResult: (calories: String, nutrients: String) -> Unit,
         onError: (String) -> Unit
     ) {
-        if (API_KEY.isBlank()) {
-            onError(context.getString(R.string.api_need_key))
-            return
-        }
 
         val url = "$BASE_URL?title=${Uri.encode(title)}&apiKey=$API_KEY"
 

@@ -14,20 +14,32 @@
 
         <TextView
             android:id="@+id/userName"
-            style="@style/Title"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/user_name" />
+            android:text="@string/user_name"
+            android:textColor="@color/text"
+            android:textSize="16sp"
+            android:textStyle="bold" />
 
         <TextView
-            style="@style/Subtitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/menu_subtitle" />
+            android:layout_marginTop="2dp"
+            android:text="@string/menu_subtitle"
+            android:textColor="@color/hint"
+            android:textSize="12sp" />
 
         <LinearLayout
             android:id="@+id/menuAdd"
-            style="@style/MenuRow">
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_card"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="12dp">
 
             <ImageView
                 android:layout_width="22dp"
@@ -45,7 +57,15 @@
 
         <LinearLayout
             android:id="@+id/menuList"
-            style="@style/MenuRow">
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_card"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="12dp">
 
             <ImageView
                 android:layout_width="22dp"
@@ -63,7 +83,15 @@
 
         <LinearLayout
             android:id="@+id/menuExit"
-            style="@style/MenuRow">
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_card"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="12dp">
 
             <ImageView
                 android:layout_width="22dp"

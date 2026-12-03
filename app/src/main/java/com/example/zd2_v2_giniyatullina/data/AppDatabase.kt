@@ -7,6 +7,7 @@ import androidx.room.RoomDatabase
 
 //База данных приложения
 
+
 @Database(entities = [Dish::class], version = 1, exportSchema = false)
 abstract class AppDatabase : RoomDatabase() {
 
